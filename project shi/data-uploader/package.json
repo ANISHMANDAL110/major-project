@@ -1,0 +1,23 @@
+{
+  "name": "stock-data-uploader",
+  "version": "1.0.0",
+  "description": "Upload stock data CSV files to Firebase",
+  "main": "data-uploader.js",
+  "scripts": {
+    "upload": "node data-uploader.js",
+    "upload-folder": "node data-uploader.js ./stock-data",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.1",
+    "csv-parser": "^3.0.0"
+  },
+  "keywords": [
+    "firebase",
+    "stock",
+    "csv",
+    "upload"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
